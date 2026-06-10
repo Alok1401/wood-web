@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wood-n-Stay Hotel | Premium Luxury Stay in Vijay Nagar, Indore</title>
+  <meta name="description" content="Experience luxury, comfort & elegance at Wood-n-Stay Hotel, Indore. Premium rooms from ₹1,236/night. 4.9★ rated, 681+ reviews. Book now!">
+  <meta name="keywords" content="Wood-n-Stay, hotel Indore, Vijay Nagar hotel, premium budget hotel, luxury stay Indore">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-logo serif">Wood-n-Stay</div>
+    <div class="loader-hindi">वुड · न · स्टे होटल</div>
+    <div class="loader-bar-wrap"><div class="loader-bar" id="lbar"></div></div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-logo-wrap">
+      <span class="nav-brand">Wood · n · Stay</span>
+      <span class="nav-hindi">वुड - न - स्टे होटल</span>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+    <button class="nav-book" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book Now</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay">
+      <div class="hero-rating">
+        <span class="hero-stars">★★★★★</span>
+        <span class="hero-rating-text">4.9 · 681+ Verified Reviews</span>
+      </div>
+      <div class="hero-eyebrow">Premium Stay · Vijay Nagar, Indore</div>
+      <h1 class="hero-title serif">Experience <em>Luxury</em>,<br>Comfort & Elegance</h1>
+      <p class="hero-sub">A premium stay experience in the heart of Vijay Nagar, Indore. Discover modern rooms, exceptional hospitality, and world-class comfort.</p>
+      <div class="hero-hindi">वुड - न - स्टे होटल · "Where Comfort Meets Luxury"</div>
+      <div class="hero-ctas">
+        <button class="cta-gold" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book Your Stay</button>
+        <button class="cta-ghost" onclick="document.getElementById('rooms').scrollIntoView({behavior:'smooth'})">Explore Rooms ↓</button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <div class="scroll-label">Scroll</div>
+    </div>
+  </section>
+
+  <!-- Booking Strip -->
+  <div class="booking-strip">
+    <div class="bk-field">
+      <div class="bk-label">Check-in</div>
+      <div class="bk-val">2:00 PM</div>
+    </div>
+    <div class="bk-field">
+      <div class="bk-label">Check-out</div>
+      <div class="bk-val">11:00 AM</div>
+    </div>
+    <div class="bk-field">
+      <div class="bk-label">Guests</div>
+      <div class="bk-val">2 Adults</div>
+    </div>
+    <div class="bk-field" style="border-right:none">
+      <div class="bk-label">Starting From</div>
+      <div class="bk-val">₹1,236 / night</div>
+    </div>
+    <button class="bk-submit" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Check Availability →</button>
+  </div>
+
+  <!-- About Section -->
+  <section class="section about-sec" id="about">
+    <div class="sec-head reveal">
+      <div class="sec-eye">About Us</div>
+      <div class="sec-title serif">Welcome to Wood-n-Stay</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="Wood-n-Stay Hotel Exterior">
+        <div class="about-img-overlay"></div>
+        <div class="about-badge">
+          <div class="about-badge-score serif">4.9 ★</div>
+          <div class="about-badge-text">681+ Reviews</div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <h3 class="serif">Where Comfort Meets Luxury</h3>
+        <p>Wood-n-Stay Hotel offers guests a modern and comfortable accommodation experience in one of Indore's most popular locations, Vijay Nagar. Designed for business travelers, families, and tourists, the hotel combines luxury, convenience, and affordability.</p>
+        <p>Located near major shopping centers, restaurants, and business hubs, Wood-n-Stay provides easy access to the city's most important destinations while maintaining a peaceful and welcoming atmosphere.</p>
+        <div class="about-features">
+          <div class="about-feat"><span class="about-feat-icon">🛏️</span><span>Premium Bedding</span></div>
+          <div class="about-feat"><span class="about-feat-icon">❄️</span><span>Air Conditioned</span></div>
+          <div class="about-feat"><span class="about-feat-icon">📶</span><span>Free High-Speed WiFi</span></div>
+          <div class="about-feat"><span class="about-feat-icon">🍳</span><span>Free Breakfast</span></div>
+          <div class="about-feat"><span class="about-feat-icon">📺</span><span>Smart Television</span></div>
+          <div class="about-feat"><span class="about-feat-icon">🚿</span><span>Hot & Cold Water</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms Section -->
+  <section class="section rooms-sec" id="rooms">
+    <div class="sec-head reveal">
+      <div class="sec-eye">Accommodations</div>
+      <div class="sec-title serif">Rooms & Suites</div>
+      <div class="sec-sub">Discover our thoughtfully designed rooms with natural wood interiors, modern amenities, and premium comfort.</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="rooms-grid">
+      <div class="room-card reveal">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=500&q=80" alt="Classic Room">
+        </div>
+        <div class="room-info">
+          <div class="room-name serif">Classic Wood Room</div>
+          <div class="room-desc">Natural timber interiors, comfortable double bed, warm ambient lighting, free Wi-Fi & complimentary breakfast.</div>
+          <div class="room-amenities">
+            <span class="room-amenity">🛏️ Double Bed</span>
+            <span class="room-amenity">❄️ AC</span>
+            <span class="room-amenity">📶 WiFi</span>
+            <span class="room-amenity">📺 TV</span>
+          </div>
+          <div class="room-bottom">
+            <div class="room-price">₹1,236 <span>/ night</span></div>
+            <button class="room-btn" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="room-card reveal">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&q=80" alt="Deluxe Room">
+          <div class="room-badge">Popular</div>
+        </div>
+        <div class="room-info">
+          <div class="room-name serif">Deluxe Double Room</div>
+          <div class="room-desc">Spacious room with premium king bed, private sitting area, daily housekeeping, and room service available.</div>
+          <div class="room-amenities">
+            <span class="room-amenity">🛏️ King Bed</span>
+            <span class="room-amenity">❄️ AC</span>
+            <span class="room-amenity">📶 WiFi</span>
+            <span class="room-amenity">🚿 Rain Shower</span>
+          </div>
+          <div class="room-bottom">
+            <div class="room-price">₹1,299 <span>/ night</span></div>
+            <button class="room-btn" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="room-card reveal">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1618773928121-c32f3e4fd43f?w=500&q=80" alt="Premium Room">
+        </div>
+        <div class="room-info">
+          <div class="room-name serif">Premium Suite</div>
+          <div class="room-desc">Our finest room with wardrobe storage, premium bedding, smart TV, and all-inclusive breakfast. Perfect for families.</div>
+          <div class="room-amenities">
+            <span class="room-amenity">🛏️ Premium Bed</span>
+            <span class="room-amenity">❄️ AC</span>
+            <span class="room-amenity">👔 Wardrobe</span>
+            <span class="room-amenity">🍳 Breakfast</span>
+          </div>
+          <div class="room-bottom">
+            <div class="room-price">₹1,499 <span>/ night</span></div>
+            <button class="room-btn" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities Section -->
+  <section class="section amenities-sec" id="amenities">
+    <div class="sec-head reveal">
+      <div class="sec-eye">Hotel Amenities</div>
+      <div class="sec-title serif">Everything You Need</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="amenities-grid reveal">
+      <div class="amenity-item"><div class="amenity-icon">📶</div><div class="amenity-name">Free WiFi</div><div class="amenity-sub">High-speed internet in all rooms</div></div>
+      <div class="amenity-item"><div class="amenity-icon">🍳</div><div class="amenity-name">Free Breakfast</div><div class="amenity-sub">Fresh Indian & continental daily</div></div>
+      <div class="amenity-item"><div class="amenity-icon">🅿️</div><div class="amenity-name">Free Parking</div><div class="amenity-sub">Secure 24/7 parking space</div></div>
+      <div class="amenity-item"><div class="amenity-icon">📍</div><div class="amenity-name">Prime Location</div><div class="amenity-sub">Heart of Vijay Nagar</div></div>
+      <div class="amenity-item"><div class="amenity-icon">🔒</div><div class="amenity-name">CCTV Security</div><div class="amenity-sub">24/7 monitoring & secure entry</div></div>
+      <div class="amenity-item"><div class="amenity-icon">🧹</div><div class="amenity-name">Daily Cleaning</div><div class="amenity-sub">Professional housekeeping</div></div>
+      <div class="amenity-item"><div class="amenity-icon">🛎️</div><div class="amenity-name">24/7 Reception</div><div class="amenity-sub">Round the clock support</div></div>
+      <div class="amenity-item"><div class="amenity-icon">❄️</div><div class="amenity-name">Air Conditioning</div><div class="amenity-sub">Climate controlled rooms</div></div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section pricing-sec" id="pricing">
+    <div class="sec-head reveal">
+      <div class="sec-eye">Best Prices</div>
+      <div class="sec-title serif">Book at the Best Rate</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="pricing-grid reveal">
+      <div class="price-card" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')" style="cursor:pointer">
+        <div class="price-source">Goibibo</div>
+        <div class="price-amount serif">₹1,236</div>
+        <div class="price-per">per night</div>
+        <ul class="price-features">
+          <li>Free Cancellation Available</li>
+          <li>Instant Booking Confirmation</li>
+          <li>Verified Guest Reviews</li>
+        </ul>
+        <button class="cta-gold" style="width:100%;margin-top:16px" onclick="event.stopPropagation();window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book on Goibibo →</button>
+      </div>
+      <div class="price-card featured" onclick="window.open('https://wa.me/917000000000?text=Hi%20Wood-n-Stay!%20I%20want%20to%20book%20a%20room%20directly.%20Please%20share%20availability.','_blank')" style="cursor:pointer">
+        <div class="price-source">Direct Booking</div>
+        <div class="price-amount serif">₹1,199</div>
+        <div class="price-per">per night</div>
+        <ul class="price-features">
+          <li>Best Price Guarantee</li>
+          <li>Free Breakfast Included</li>
+          <li>Early Check-in Available</li>
+          <li>Direct WhatsApp Support</li>
+        </ul>
+        <a href="https://wa.me/917000000000?text=Hi%20Wood-n-Stay!%20I%20want%20to%20book%20a%20room%20directly." target="_blank" class="wa-btn" style="width:100%;margin-top:16px;justify-content:center;text-decoration:none" onclick="event.stopPropagation()">💬 Book via WhatsApp →</a>
+      </div>
+      <div class="price-card" onclick="window.open('https://www.agoda.com/wood-n-stay/hotel/indore-in.html','_blank')" style="cursor:pointer">
+        <div class="price-source">Agoda</div>
+        <div class="price-amount serif">₹1,299</div>
+        <div class="price-per">per night</div>
+        <ul class="price-features">
+          <li>Free Breakfast</li>
+          <li>Free Cancellation</li>
+          <li>Double Bed Rooms</li>
+        </ul>
+        <button class="cta-gold" style="width:100%;margin-top:16px" onclick="event.stopPropagation();window.open('https://www.agoda.com/wood-n-stay/hotel/indore-in.html','_blank')">Book on Agoda →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery-sec" id="gallery">
+    <div class="sec-head reveal">
+      <div class="sec-eye">Gallery</div>
+      <div class="sec-title serif">Explore Wood-n-Stay</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="gallery-mosaic reveal">
+      <div class="gallery-tile gt-main">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=80" alt="Hotel Exterior">
+        <div class="gallery-tile-overlay"><span class="gallery-tile-label">Hotel Exterior</span></div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=400&q=80" alt="Premium Room">
+        <div class="gallery-tile-overlay"><span class="gallery-tile-label">Premium Room</span></div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80" alt="Bathroom">
+        <div class="gallery-tile-overlay"><span class="gallery-tile-label">Clean Washroom</span></div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&q=80" alt="Deluxe Room">
+        <div class="gallery-tile-overlay"><span class="gallery-tile-label">Deluxe Room</span></div>
+      </div>
+      <div class="gallery-tile">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Common Area">
+        <div class="gallery-tile-overlay"><span class="gallery-tile-label">Common Area</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="section reviews-sec" id="reviews">
+    <div class="sec-head reveal">
+      <div style="display:flex;justify-content:center">
+        <div class="rating-badge">
+          <span class="rb-score serif">4.9</span>
+          <div>
+            <div class="rb-stars">★★★★★</div>
+            <div class="rb-reviews">681+ Verified Reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-eye" style="margin-top:16px">Guest Testimonials</div>
+      <div class="sec-title serif">What Our Guests Say</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="reviews-grid">
+      <div class="rev-card reveal">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">"The wooden interiors gave such a warm, cosy feeling. Best budget hotel in Vijay Nagar. Free breakfast was absolutely delicious!"</div>
+        <div class="rev-author">Priya M. · Indore · Google Review</div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">"Incredibly clean rooms, great location near Chai Chaska, and the staff were extremely helpful. Fast check-in experience. Will definitely return."</div>
+        <div class="rev-author">Rahul S. · Mumbai · Google Review</div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">"Fantastic value for money. The natural wood theme makes it stand out from every other hotel in the area. Friendly staff, comfortable stay."</div>
+        <div class="rev-author">Ankita D. · Bhopal · Google Review</div>
+      </div>
+    </div>
+    <div class="rev-highlight reveal">
+      <span class="rev-tag">Excellent Hospitality</span>
+      <span class="rev-tag">Clean Rooms</span>
+      <span class="rev-tag">Affordable Pricing</span>
+      <span class="rev-tag">Prime Location</span>
+      <span class="rev-tag">Comfortable Stay</span>
+      <span class="rev-tag">Friendly Staff</span>
+      <span class="rev-tag">Fast Check-In</span>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section class="section location-sec" id="contact">
+    <div class="sec-head reveal">
+      <div class="sec-eye">Find Us</div>
+      <div class="sec-title serif">Location & Contact</div>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="location-grid">
+      <div class="location-map reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.8!2d75.8930!3d22.7530!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd0000000001%3A0x1!2sWood-N-Stay%2C+Vijay+Nagar%2C+Indore!5e0!3m2!1sen!2sin!4v1" allowfullscreen loading="lazy" title="Wood-n-Stay Hotel Location - Vijay Nagar, Indore"></iframe>
+      </div>
+      <div class="location-info reveal">
+        <h3 class="serif">Wood-n-Stay Hotel</h3>
+        <div class="location-address">
+          20, Near Chai Chaska,<br>
+          Vijay Nagar, Scheme No. 54,<br>
+          Indore, Madhya Pradesh – 452010<br>
+          <span style="font-size:11px;color:rgba(200,169,110,.4)">Plus Code: QV3W+4M, Indore</span>
+        </div>
+        <div class="location-details">
+          <div class="loc-detail">
+            <div class="loc-detail-label">Check-In</div>
+            <div class="loc-detail-val">2:00 PM</div>
+          </div>
+          <div class="loc-detail">
+            <div class="loc-detail-label">Check-Out</div>
+            <div class="loc-detail-val">11:00 AM</div>
+          </div>
+          <div class="loc-detail">
+            <div class="loc-detail-label">Rating</div>
+            <div class="loc-detail-val">4.9 ★ (681+)</div>
+          </div>
+          <div class="loc-detail">
+            <div class="loc-detail-label">Category</div>
+            <div class="loc-detail-val">Premium Budget</div>
+          </div>
+        </div>
+        <div class="nearby-list">
+          <div class="nearby-item"><span class="nearby-icon">☕</span><span class="nearby-name">Chai Chaska — Walking Distance</span></div>
+          <div class="nearby-item"><span class="nearby-icon">🛍️</span><span class="nearby-name">Shopping Centers — Nearby</span></div>
+          <div class="nearby-item"><span class="nearby-icon">🍽️</span><span class="nearby-name">Restaurants — Multiple Options</span></div>
+          <div class="nearby-item"><span class="nearby-icon">✈️</span><span class="nearby-name">Airport — Easy Connectivity</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <div class="ctab-eye reveal">Ready to Check In?</div>
+    <div class="ctab-title serif reveal">Book Your Perfect Stay Today</div>
+    <div class="ctab-sub reveal">Free cancellation · Free breakfast · Free parking · From ₹1,236/night</div>
+    <div class="ctab-actions reveal">
+      <button class="cta-gold" onclick="window.open('https://www.goibibo.com/hotels/wood-n-stay-hotel-in-indore-638764663400799277/','_blank')">Book on Goibibo →</button>
+      <button class="cta-gold" onclick="window.open('https://www.agoda.com/wood-n-stay/hotel/indore-in.html','_blank')" style="background:transparent;border:1px solid #c8a96e;color:#c8a96e">Book on Agoda →</button>
+      <a href="https://wa.me/917000000000?text=Hi%20Wood-n-Stay!%20I%20want%20to%20book%20a%20room.%20Please%20share%20availability%20and%20pricing." class="wa-btn" target="_blank">💬 WhatsApp Booking</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand-wrap">
+        <div class="footer-brand serif">Wood · n · Stay</div>
+        <div class="footer-tagline">Where Comfort Meets Luxury</div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#rooms">Rooms</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h4>Info</h4>
+          <a href="#amenities">Amenities</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Address</h4>
+          <a style="cursor:default">20, Near Chai Chaska</a>
+          <a style="cursor:default">Vijay Nagar, Scheme 54</a>
+          <a style="cursor:default">Indore, MP 452010</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Wood-n-Stay Hotel. All rights reserved.</span>
+      <span>वुड - न - स्टे होटल · Premium Stay Experience in the Heart of Indore</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
